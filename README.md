@@ -1,17 +1,30 @@
 # MMCT Tools – ID6 Apps Installer
 
-Download the latest Windows x64 installer: [MMCT-Tools-ID6-Installer.exe](https://github.com/MMCodingTuning/MMCT-Tools-ID6-Installer/releases/latest/download/MMCT-Tools-ID6-Installer.exe).
+[Die neueste Windows-x64-Version herunterladen](https://github.com/MMCodingTuning/MMCT-Tools-ID6-Installer/releases/latest/download/MMCT-Tools-ID6-Installer.exe).
 
-This is the German-language MMCT Tools edition of the iDriveDeck installer. It runs locally on your Windows computer and connects to the vehicle over a supported ENET or MHD Wi-Fi connection; this repository is a download page, not a web installer. Check compatibility in the installer before installation and keep the vehicle parked during setup.
+Dies ist die deutsche MMCT-Tools-Ausgabe des ID6Apps-Installers. Das Programm läuft lokal auf deinem Windows-PC und verbindet sich von dort über einen unterstützten ENET- oder MHD-WLAN-Adapter mit dem Fahrzeug. Diese GitHub-Seite ist kein browserbasierter Web-Installer.
 
-## German in-car labels
+## Installation
 
-The installer translates visible menu labels and app names that are defined in the included XML files. Internal identifiers, vehicle profiles, measurements and standard units are preserved for compatibility. Text built into native binaries or graphics, as well as third-party app content and product trademarks, is not automatically translated.
+1. Lade die EXE herunter und starte sie auf dem PC.
+2. Aktiviere den temporären SSH-Zugang und verbinde den passenden Adapter.
+3. Prüfe im Installer die Kompatibilität, bevor du Apps auswählst.
+4. Halte das Fahrzeug während Installation und Neustart von iDrive geparkt.
 
-## Credits and licensing
+Die EXE ist nicht Authenticode-signiert; Windows kann deshalb eine SmartScreen-Warnung anzeigen. Prüfe die SHA-256-Prüfsumme in den Release-Hinweisen, wenn du die Datei verifizieren möchtest.
 
-This edition is based on [inotbarnacle/iDriveDeck](https://github.com/inotbarnacle/iDriveDeck). MMCT Tools identifies the German localization and packaging; it does not claim authorship of the upstream project or third-party apps. Original copyright notices and applicable licenses are retained. See [LICENSE](LICENSE) and the license/notice files attached to the latest release.
+## Apps und Funktionen
 
-## Compatibility
+- **Fahranzeigen:** Ladedruckanzeigen, Schaltanzeige, Beschleunigungsmessung, Warmlaufanzeige, Leistungsanzeige und Hybridübersicht.
+- **Fahrzeugwerkzeuge:** Motorfehlercodes, Partikelfilterstatus, Allradsteuerung (experimentell), Lichtmuster, ID6-App-Aktualisierungen und Abgasklappensteuerung.
+- **Tuning:** MHD+-Paket, Bootmod3-Paket oder MG Flasher.
+- **Weitere Apps:** iDrive-Erscheinungsbild und Düsenspiel.
+- **Projektion:** Android Auto per USB, CarPlay-Navigation im HUD und Apple CarPlay per USB.
 
-The installer offers NBT Evo / iDrive 6 and an early-beta EntryNav2 path. Support depends on the head unit, firmware, display and installed vehicle equipment; no universal compatibility is guaranteed. Follow the [German quick-start guide](https://github.com/inotbarnacle/iDriveDeck/blob/main/source/tools/desktop-installer/Installer-Quick-Start-de.md) and its safety instructions.
+Die Verfügbarkeit hängt von Steuergerät, Firmware und Ausstattung ab. Die Prüfung im Installer ist maßgeblich; die Liste ist keine Zusicherung für jedes BMW-Modell.
+
+## Herkunft und Lizenz
+
+Diese deutsche Ausgabe wurde von MMCT Tools lokalisiert und verpackt und basiert auf [inotbarnacle/iDriveDeck](https://github.com/inotbarnacle/iDriveDeck). Sie beansprucht nicht die Urheberschaft am Originalprojekt oder an Drittanbieter-Apps. Originale Urheber- und Lizenzhinweise bleiben erhalten. Siehe [LICENSE](LICENSE) und das Lizenz-/Hinweispaket im neuesten Release.
+
+Beschriftungen der App-Menüs, die in XML-Dateien definiert sind, werden übersetzt. Interne IDs, Fahrzeugprofile, Messwerte und Einheiten bleiben aus Kompatibilitätsgründen erhalten. Texte in nativen Binärdateien, Grafiken und externen Apps werden nicht automatisch lokalisiert.
